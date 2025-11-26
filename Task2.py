@@ -1,5 +1,6 @@
 #list of numers from 1 to 10
 numbers = list(range(1, 11))
+print("Original list of numbers:", numbers)
 
 #extract first 5 numbers
 first_five = numbers[:5]
